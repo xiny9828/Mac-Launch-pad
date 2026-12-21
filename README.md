@@ -2,6 +2,12 @@
 
 macOS 启动台定制版本，包含原生设置窗口、定制关于页面、布局功能和安装包。
 
+## 产品效果
+
+| 关于页面 | 布局页面 |
+| --- | --- |
+| ![关于页面](./preview/product-about-light.png) | ![布局页面](./preview/product-layout-dark.png) |
+
 ## 发布文件
 
 - **启动台安装包.dmg**：macOS 安装包
