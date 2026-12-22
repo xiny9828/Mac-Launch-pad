@@ -14,8 +14,9 @@
 
 ## 产品效果
 
-<img width="6000" height="4500" alt="Image0001-tuya" src="https://github.com/user-attachments/assets/dde4eac3-cb9d-4896-ba06-0a39728778e3" />
-<img width="6000" height="4500" alt="2-tuya" src="https://github.com/user-attachments/assets/0b20f4b7-7afe-45b2-9a17-829873eab68f" />
+<img width="3008" height="1692" alt="位图" src="https://github.com/user-attachments/assets/43fc9f84-8649-4f74-a9ee-a2de9a7337e6" />
+<img width="3008" height="1692" alt="位图 2" src="https://github.com/user-attachments/assets/d87452c8-b21f-4e47-92e2-1ea8309a4dfd" />
+
 
 
 ## 安装
