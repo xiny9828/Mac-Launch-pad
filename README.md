@@ -4,9 +4,10 @@ macOS 启动台定制版本，包含原生设置窗口、定制关于页面、�
 
 ## 产品效果
 
-| 关于页面 | 布局页面 |
-| --- | --- |
-| ![关于页面](./preview/product-about-light.png) | ![布局页面](./preview/product-layout-dark.png) |
+<img width="6000" height="4500" alt="Image0001-tuya" src="https://github.com/user-attachments/assets/dde4eac3-cb9d-4896-ba06-0a39728778e3" />
+<img width="6000" height="4500" alt="2-tuya" src="https://github.com/user-attachments/assets/0b20f4b7-7afe-45b2-9a17-829873eab68f" />
+
+
 
 ## 发布文件
 
